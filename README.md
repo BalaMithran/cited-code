@@ -53,8 +53,14 @@ The right column isn't a mockup — those links are real and clickable on this e
 ## Install
 
 ```
+/plugin install cited-code --marketplace BalaMithran/cited-code
+```
+
+On Claude Code older than 2.1.275, add the marketplace first:
+
+```
 /plugin marketplace add BalaMithran/cited-code
-/plugin install cited-code
+/plugin install cited-code@cited-code
 ```
 
 That's the whole install. Two hook scripts, plain bash, nothing to `npm install` and nothing that phones home. Works the moment you open Claude Code in any repo.

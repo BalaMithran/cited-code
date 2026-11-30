@@ -1,5 +1,6 @@
 {
   "name": "cited-code",
+  "version": "1.0.0",
   "description": "Turns code references in Claude Code's responses into clickable jump-to-code links, at a configurable citation-density level (lite/paranoid/ocd/yolo).",
   "author": {
     "name": "BalaMithran",
@@ -30,5 +31,7 @@
         ]
       }
     ]
-  }
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/BalaMithran/cited-code"
 }
