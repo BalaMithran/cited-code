@@ -63,6 +63,8 @@ On Claude Code older than 2.1.275, add the marketplace first:
 /plugin install cited-code@cited-code
 ```
 
+> **Two editions.** This repo root is the full plugin: two small hooks keep the level active every turn. [skill-only/](skill-only/) is the same rules as a single skill with no hooks or scripts. It's the version submitted to Anthropic's plugin directory, which accepts hooks only from verified organizations. The hook version holds the level more reliably in long sessions.
+
 That's the whole install. Two hook scripts, plain bash, nothing to `npm install` and nothing that phones home. Works the moment you open Claude Code in any repo.
 
 **Trigger:** on by default at `paranoid` from the first message. Switch anytime with `/cited-code yolo|lite|paranoid|ocd`, or just say it — "cited-code ocd", "stop cited-code" both work, no slash required.

@@ -1,0 +1,12 @@
+{
+  "name": "cited-code",
+  "version": "1.0.0",
+  "description": "Turns code references in Claude's answers into clickable jump-to-code links, verified against the repo, at a density level you pick (lite/paranoid/ocd/yolo).",
+  "author": {
+    "name": "BalaMithran",
+    "url": "https://github.com/BalaMithran"
+  },
+  "homepage": "https://github.com/BalaMithran/cited-code",
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png"
+}
